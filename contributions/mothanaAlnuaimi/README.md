@@ -1,0 +1,3 @@
+# Revenue Share by Product Category
+
+This chart shows how total marketplace revenue is distributed across product categories in the Amman Digital Market after removing cancelled orders and suspicious quantities above 100. The main finding is that revenue is not evenly distributed: a small number of categories contributes a much larger share of total sales than the rest. This matters because category concentration affects inventory planning, promotion strategy, and business risk. If too much revenue depends on only one or two categories, the marketplace becomes more vulnerable to stock issues or demand shifts. A market manager can use this view to prioritize high-performing categories while also monitoring overdependence.
